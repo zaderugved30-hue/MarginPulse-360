@@ -54,14 +54,59 @@ MarginPulse 360 addresses these challenges using Microsoft Excel.
 
 ## 🖥️ Dashboard Preview
 
-[Download the Excel Dashboard](MarginPulse_360_Command_Center.xlsx)
+## 🖥️ Dashboard Preview
 
-<!-- Add the following image once Images/Dashboard.png exists.
-![MarginPulse 360 Dashboard](Images/Dashboard.png)
--->
+### 1. Executive Dashboard
 
-The dashboard contains six KPI cards, six Excel charts and seven
-interactive dropdown filters.
+An overview of sales, profitability, orders and customer performance.
+
+![Executive Dashboard](Images/Dashboard.png)
+
+---
+
+### 2. Yearly Performance Analysis
+
+Sales and profitability analysis using the year filter.
+
+![Yearly Analysis](Images/Year_Analysis.png)
+
+---
+
+### 3. Regional Performance Analysis
+
+Regional sales and profitability performance.
+
+![Regional Analysis](Images/Regional_Analysis.png)
+
+---
+
+### 4. Product Performance Analysis
+
+Product-level sales and profitability analysis.
+
+![Product Analysis](Images/Product_Analysis.png)
+
+---
+
+### 5. Business Insights
+
+Key business findings and management recommendations.
+
+![Business Insights](Images/Insights.png)
+
+---
+
+### 6. KPI Calculations
+
+Business metrics and financial calculations.
+
+![KPI Calculations](Images/Calculations.png)
+
+---
+
+## 📥 Download Dashboard
+
+[Download Excel Dashboard](MarginPulse_360_Command_Center.xlsx)
 
 ### Dashboard Charts
 
