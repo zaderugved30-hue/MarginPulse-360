@@ -54,8 +54,6 @@ MarginPulse 360 addresses these challenges using Microsoft Excel.
 
 ## 🖥️ Dashboard Preview
 
-## 🖥️ Dashboard Preview
-
 ### 1. Executive Dashboard
 
 An overview of sales, profitability, orders and customer performance.
